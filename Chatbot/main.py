@@ -10,7 +10,7 @@ app.secret_key = 'your_secret_key'
 
 df = pd.read_csv('updated_zeneith_csv.csv')
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyBNHawPkAMRTKA_rbiClfAY7-58HS7uOi4"
+os.environ["GOOGLE_API_KEY"] = "from google ai studio create and copy the api key here"
 
 dataset_summary = df.to_string()
 
@@ -113,3 +113,4 @@ def ask():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
